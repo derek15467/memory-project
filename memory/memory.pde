@@ -1,9 +1,14 @@
+
 void setup() {
   size(1000, 1000);
   
 }
 
 void draw() {
+  background(#4DDBD7);
+  fill(0, 255, 0);
+  rect(0, 500, 1000, 1000);
+  //noFill();
   //base of the temple
   rect(225, 600, 550, 50);
   rect(275, 550, 450, 50);
@@ -47,4 +52,5 @@ void draw() {
   rect(470, 190, 60, 75);
   rect(477, 197, 46, 61);
  
+  quad(400, 650, 600, 650, 750, 1000, 250, 1000);
 }
